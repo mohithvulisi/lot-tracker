@@ -4,6 +4,9 @@ A highly immersive, scroll-driven product landing page for **LOT**, a revolution
 
 ---
 
+![LOT Interactive Exploded Teardown](assets/lot-teardown.webp)
+
+![LOT Hardware Hero View](assets/lot-hero.webp)
 
 ---
 
